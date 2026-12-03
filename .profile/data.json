@@ -1,6 +1,6 @@
 {
- "key": "be9f2164",
- "stars": 8,
+ "key": "97359682",
+ "stars": 9,
  "contributions": 35,
  "repos": 4,
  "followers": 0,
@@ -119,10 +119,18 @@
    {
     "c": 0,
     "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
     "today": true
    },
-   null,
-   null,
    null,
    null
   ]
@@ -138,7 +146,7 @@
    "url": "https://github.com/Velmi1337/ALOL",
    "text": "ALOL — Arizona RP and Rodina RP on Linux. Rust/GTK 3, Material 3 Expressive, Wine/Proton and mods. Available on AUR (alol), as AppImage and Arch/CachyOS and Fedora packages.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "Rust",
    "topics": [
     "arizona-rp",
